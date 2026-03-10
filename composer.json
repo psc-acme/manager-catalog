@@ -1,0 +1,37 @@
+{
+    "name": "psc-acme/manager-catalog",
+    "description": "Package manager-catalog for psc-acme organization",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Philipp Scheit",
+            "email": "p.scheit@packagist.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "PscAcme\\ManagerCatalog\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.1",
+        "carbon/carbon": "^3.0",
+        "league/csv": "^9.0",
+        "psc-acme/wrapper-product": "^1.0"
+    },
+    "require-dev": {
+        "vimeo/psalm": "^5.0"
+    },
+    "minimum-stability": "stable",
+    "config": {
+        "secure-http": false
+    },
+    "repositories": {
+        "private-packagist": {
+            "type": "composer",
+            "url": "http://repo.packagist.com.lo/psc-acme/"
+        },
+        "packagist.org": false
+    }
+}
